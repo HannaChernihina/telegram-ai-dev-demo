@@ -1,0 +1,27 @@
+{
+  "name": "telegram-ai-dev-demo",
+  "version": "1.0.0",
+  "description": "Telegram bot with AI-powered Vue demo generation",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "ngrok": "~/Downloads/ngrok http 3000",
+    "server": "cd server && node server.js",
+    "server:dev": "cd server && nodemon server.js",
+    "localhost": "cd repos/HannaChernihina.github.io && npm run dev"
+  },
+  "keywords": ["telegram", "bot", "ai", "vue", "demo"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "body-parser": "^1.20.2",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "openai": "^4.20.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
